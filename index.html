@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sayuni Perera Portfolio</title>
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css" />
+  <!-- Your stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══════════════ NAV ═══════════════ -->
+<nav>
+  <div class="nav-logo">Sayuni Perera</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<div class="hero-wrap">
+  <div class="hero-left">
+    <div class="hero-tag">Aspiring Financial Data Analyst</div>
+    <h1>Hi, I'm <span>Sayuni</span>
+    <p>Final year IT undergraduate & CIMA student building the bridge between financial intelligence and data analytics. Passionate about turning numbers into strategic insights.</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">View my work</a>
+      <a href="#contact" class="btn-outline">Get in touch</a>
+    </div>
+    <div class="hero-chips">
+      <span class="chip">CIMA</span>
+      <span class="chip">Data Analytics</span>
+      <span class="chip">Financial Data Analytics</span>
+      <span class="chip">Digital Marketing</span>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="orbit-ring"><div class="orbit-dot"></div></div>
+    <div class="profile-circle">
+      <img src="profile.jpg" alt="Sayuni Perera" />
+    </div>
+  </div>
+</div>
+<hr class="divider">
+
+<!-- ═══════════════ ABOUT ═══════════════ -->
+<section id="about">
+  <div class="section-label">About me</div>
+  <div class="section-title">My story so far</div>
+  <div class="about-grid">
+    <div class="about-text">
+      <p>I'm a final year BSc. Information Technology undergraduate at Rajarata University of Sri Lanka. My vision is clear - to become a Financial Data Analyst who bridges the worlds of business and data.</p>
+      <p>I'm currently pursuing CIMA (Operational Level) to build deep expertise in finance and management, while simultaneously completing the IBM Data Analyst Professional Certificate to sharpen my technical edge.</p>
+      <p>Outside academics, I'm an active swimmer representing my university, Editor in Chief at Rotaract Club of Rajarata University, and a content writer across multiple university communities.</p>
+    </div>
+    <div class="about-stats">
+      <div class="stat-card"><div class="stat-num">Trainee Accountant</div><div class="stat-desc">at AccSense Chartered Accountants</div></div>
+      <div class="stat-card"><div class="stat-num">CIMA</div><div class="stat-desc">Cert. BA <br>Operational Level - Reading </div></div>
+      <div class="stat-card"><div class="stat-num">10+</div><div class="stat-desc">Certifications</div></div>
+      <div class="stat-card"><div class="stat-num">3+</div><div class="stat-desc">Leadership Roles</div></div>
+    </div>
+  </div>
+</section>
+<hr class="divider">
+
+<!-- ═══════════════ SKILLS ═══════════════ -->
+<section id="skills">
+  <div class="section-label">What I bring</div>
+  <div class="section-title">Skills & expertise</div>
+  <div class="skills-grid">
+    <div class="skill-cat">
+      <div class="skill-cat-title"><i class="ti ti-chart-bar"></i> Data & Analytics</div>
+      <div class="skill-item">Python (Beginner–Intermediate)</div>
+      <div class="skill-item">IBM Data Analytics</div>
+      <div class="skill-item">Data interpretation</div>
+      <div class="skill-item">AI & Machine Learning</div>
+    </div>
+    <div class="skill-cat">
+      <div class="skill-cat-title"><i class="ti ti-building-bank"></i> Finance & Business</div>
+      <div class="skill-item">CIMA Cert BA</div>
+      <div class="skill-item">Management accounting</div>
+      <div class="skill-item">Business operations</div>
+      <div class="skill-item">Financial reporting</div>
+    </div>
+    <div class="skill-cat">
+      <div class="skill-cat-title"><i class="ti ti-speakerphone"></i> Digital Marketing</div>
+      <div class="skill-item">Social media marketing</div>
+      <div class="skill-item">Content marketing</div>
+      <div class="skill-item">Marketing analytics</div>
+      <div class="skill-item">Graphic design</div>
+    </div>
+    <div class="skill-cat">
+      <div class="skill-cat-title"><i class="ti ti-users"></i> Soft Skills</div>
+      <div class="skill-item">Team leadership</div>
+      <div class="skill-item">Content writing</div>
+      <div class="skill-item">Project management</div>
+      <div class="skill-item">Communication</div>
+    </div>
+  </div>
+</section>
+<hr class="divider">
+
+<!-- ═══════════════ PROJECTS ═══════════════ -->
+<section id="projects">
+  <div class="section-label">What I've built</div>
+  <div class="section-title">Projects</div>
+  <div class="section-sub">A curated collection of my work across tech, design, and content creation.</div>
+
+  <div class="filter-tabs">
+    <button class="filter-btn active" onclick="filterProjects('fyp', event)">Final Year Project</button>
+    <button class="filter-btn" onclick="filterProjects('social', event)">Social Media Posts</button>
+    <button class="filter-btn" onclick="filterProjects('magazine', event)">Rotaract Magazines</button>
+    <button class="filter-btn" onclick="filterProjects('web', event)">Websites</button>
+  </div>
+
+  <div class="cards-grid" id="projectsGrid">
+
+    <!-- ── FYP (shown by default) ── -->
+    <div class="fyp-card" data-cat="fyp" onclick="openModal('fyp-main')">
+      <div class="fyp-header">
+        <div class="p-card-badge">Final Year Research Project — Team Leader</div>
+        <div class="p-card-title" style="font-size:15px; margin-bottom:6px;">
+          E-Learning Platform for Problem Analysis and Program Design Guidance with Gamification and Personalized Feedback
+        </div>
+        <div class="p-card-desc">
+          An AI-driven e-learning platform for beginner programmers.
+        </div>
+      </div>
+      <div class="fyp-photos">
+        <div class="fyp-photo"><img src="Home Page.png" alt="Home Page of CodeX Web Platform" /></div>
+        <div class="fyp-photo"><img src="NLP.png" alt="NLP Decomposition Result of the CodeX Web Platform" /></div>
+        <div class="fyp-photo"><img src="Feedback 1.png" alt="Feedback Page of the CodeX Web Platform" /></div>
+        <div class="fyp-photo"><img src="Feedback 2.png" alt="Feedback Page of the CodeX Web Platform" /></div>
+      </div>
+      <div class="fyp-tags">
+        <span class="p-tag">Reinforcement Learning</span>
+        <span class="p-tag">DQN</span>
+        <span class="p-tag">NLP</span>
+        <span class="p-tag">Python</span>
+        <span class="p-tag">Gamification</span>
+        <span class="p-tag">Personalized Feedback</span>
+      </div>
+    </div>
+
+    <!-- ── SOCIAL MEDIA POSTS (hidden by default) ──
+         TO ADD POST IMAGES — replace <div class="p-card-thumb-ph">...</div> with:
+         <img class="p-card-thumb" src="images/post1.jpg" alt="Post title" />
+         Also update postData in script.js with the same path.
+    -->
+    <div class="p-card" data-cat="social" style="display:none" onclick="openPost('s1')">
+      <img class="p-card-thumb" src="1st Issue Flyer.png" alt="ENVOY Volume III - Issue 1 Flyer" />
+      <div class="p-card-body">
+        <div class="p-card-badge">Facebook</div>
+        <div class="p-card-badge">LinkedIn</div>
+        <div class="p-card-title">ENVOY Volume III - Issue 1</div>
+        <div class="p-card-desc">The first issue of the quarterly newsletter of the Rotaract Club of Rajarata University, for the term 25/26.</div>
+        <div class="p-card-tags"><span class="p-tag">Canva</span><span class="p-tag">Post Design</span></div>
+      </div>
+    </div>
+    <div class="p-card" data-cat="social" style="display:none" onclick="openPost('s2')">
+      <img class="p-card-thumb" src="2nd Issue Flyer.png" alt="ENVOY Volume III - Issue 2 Flyer" />
+      <div class="p-card-body">
+        <div class="p-card-badge">Facebook</div>
+        <div class="p-card-badge">LinkedIn</div>
+        <div class="p-card-title">ENVOY Volume III - Issue 2</div>
+        <div class="p-card-desc">The second issue of the quarterly newsletter of the Rotaract Club of Rajarata University, for the term 25/26.</div>
+        <div class="p-card-tags"><span class="p-tag">Canva</span><span class="p-tag">Post Design</span></div>
+      </div>
+    </div>
+    <div class="p-card" data-cat="social" style="display:none" onclick="openPost('s3')">
+      <img class="p-card-thumb" src="3rd Issue Flyer.png" alt="ENVOY Volume III - Issue 3 Flyer" />
+      <div class="p-card-body">
+        <div class="p-card-badge">Facebook</div>
+        <div class="p-card-badge">LinkedIn</div>
+        <div class="p-card-title">ENVOY Volume III - Issue 3</div>
+        <div class="p-card-desc">The third issue of the quarterly newsletter of the Rotaract Club of Rajarata University, for the term 25/26.</div>
+        <div class="p-card-tags"><span class="p-tag">Canva</span><span class="p-tag">Post Design</span></div>
+      </div>
+    </div>
+    <div class="p-card" data-cat="social" style="display:none" onclick="openPost('s4')">
+      <img class="p-card-thumb" src="4th Issue Flyer.png" alt="ENVOY Volume III - Issue 4 Flyer" />
+      <div class="p-card-body">
+        <div class="p-card-badge">Facebook</div>
+        <div class="p-card-badge">LinkedIn</div>
+        <div class="p-card-title">ENVOY Volume III - Issue 4</div>
+        <div class="p-card-desc">The fourth issue of the quarterly newsletter of the Rotaract Club of Rajarata University, for the term 25/26.</div>
+        <div class="p-card-tags"><span class="p-tag">Canva</span><span class="p-tag">Post Design</span></div>
+      </div>
+    </div>
+    <div class="p-card" data-cat="social" style="display:none" onclick="openPost('s5')">
+      <img class="p-card-thumb" src="NATURE.jpg" alt="Nature Post I" />
+      <div class="p-card-body">
+        <div class="p-card-badge">Facebook</div>
+        <div class="p-card-badge">LinkedIn</div>
+        <div class="p-card-title">Nature Post I</div>
+        <div class="p-card-desc">Creative Nature Post</div>
+        <div class="p-card-tags"><span class="p-tag">Canva</span><span class="p-tag">Post Design</span></div>
+      </div>
+    </div>
+    <div class="p-card" data-cat="social" style="display:none" onclick="openPost('s6')">
+      <img class="p-card-thumb" src="hummingbird.jpg" alt="Nature Post II" />
+      <div class="p-card-body">
+        <div class="p-card-badge">Facebook</div>
+        <div class="p-card-badge">LinkedIn</div>
+        <div class="p-card-title">Nature Post II</div>
+        <div class="p-card-desc">Creative Post of a Hummingbird</div>
+        <div class="p-card-tags"><span class="p-tag">Canva</span><span class="p-tag">Post Design</span></div>
+      </div>
+    </div>
+
+    <!-- ── MAGAZINES (hidden by default) ──
+         TO ADD MAGAZINE COVERS — replace <div class="mag-thumb-ph">...</div> with:
+         <img class="mag-thumb" src="images/mag1.jpg" alt="Edition 01" />
+         Also replace href="#" with the real magazine URL.
+    -->
+    <div class="mag-card" data-cat="magazine" style="display:none">
+      <img class="mag-thumb" src="ENVOY1.png" alt="ENVOY Volume III - Issue 1" />
+      <div class="mag-body">
+        <div class="p-card-badge">Rotaract Magazine</div>
+        <div class="mag-title">ENVOY Volume III - Issue 1</div>
+        <div class="mag-desc">Club highlights, events & member spotlights.</div>
+        <a class="mag-link" href="https://online.anyflip.com/zyeqb/pmrg/" target="_blank"><i class="ti ti-external-link"></i> View magazine</a>
+      </div>
+    </div>
+    <div class="mag-card" data-cat="magazine" style="display:none">
+      <img class="mag-thumb" src="ENVOY2.png" alt="ENVOY Volume III - Issue 2" />
+      <div class="mag-body">
+        <div class="p-card-badge">Rotaract Magazine</div>
+        <div class="mag-title">ENVOY Volume III - Issue 2</div>
+        <div class="mag-desc">Community service stories and leadership insights.</div>
+        <a class="mag-link" href="https://online.anyflip.com/zyeqb/zzdx/" target="_blank"><i class="ti ti-external-link"></i> View magazine</a>
+      </div>
+    </div>
+    <div class="mag-card" data-cat="magazine" style="display:none">
+      <img class="mag-thumb" src="ENVOY3.png" alt="ENVOY Volume III - Issue 3" />
+      <div class="mag-body">
+        <div class="p-card-badge">Rotaract Magazine</div>
+        <div class="mag-title">ENVOY Volume III - Issue 3</div>
+        <div class="mag-desc">Inter-university collaborations and achievements.</div>
+        <a class="mag-link" href="https://anyflip.com/zyeqb/niqq/" target="_blank"><i class="ti ti-external-link"></i> View magazine</a>
+      </div>
+    </div>
+    <div class="mag-card" data-cat="magazine" style="display:none">
+      <img class="mag-thumb" src="ENVOY4.png" alt="ENVOY Volume III - Issue 4" />
+      <div class="mag-body">
+        <div class="p-card-badge">Rotaract Magazine</div>
+        <div class="mag-title">ENVOY Volume III - Issue 4</div>
+        <div class="mag-desc">Celebrating a full year of impact and service.</div>
+        <a class="mag-link" href="https://online.anyflip.com/zyeqb/wjpq/" target="_blank"><i class="ti ti-external-link"></i> View magazine</a>
+      </div>
+    </div>
+
+    <!-- ── WEBSITES (hidden by default) ──
+         TO ADD SCREENSHOT — replace <div class="p-card-thumb-ph">...</div> with:
+         <img class="p-card-thumb" src="images/web1.jpg" alt="Website name" />
+         Also replace href="#" in the GitHub link with the real URL.
+    -->
+    <div class="web-card" data-cat="web" style="display:none">
+      <div class="p-card-thumb-ph"><i class="ti ti-layout"></i></div>
+      <div class="p-card-body">
+        <div class="coming-soon-badge">Coming Soon</div>
+        <div class="p-card-title">Personal Finance Tracker</div>
+        <div class="p-card-desc">Web app for tracking expenses, budgets and financial goals.</div>
+        <div class="p-card-tags"><span class="p-tag">HTML/CSS</span><span class="p-tag">JavaScript</span><span class="p-tag">Finance</span></div>
+        <a class="web-card-link" href="#" target="_blank"><i class="ti ti-brand-github"></i> View on GitHub</a>
+      </div>
+    </div>
+    <div class="web-card" data-cat="web" style="display:none">
+      <div class="p-card-thumb-ph"><i class="ti ti-layout"></i></div>
+      <div class="p-card-body">
+        <div class="coming-soon-badge">Coming Soon</div>
+        <div class="p-card-title">Data Dashboard UI</div>
+        <div class="p-card-desc">Analytics dashboard for visualizing business KPIs and data trends.</div>
+        <div class="p-card-tags"><span class="p-tag">React</span><span class="p-tag">Charts</span><span class="p-tag">Analytics</span></div>
+        <a class="web-card-link" href="#" target="_blank"><i class="ti ti-brand-github"></i> View on GitHub</a>
+      </div>
+    </div>
+    <div class="web-card" data-cat="web" style="display:none">
+      <div class="p-card-thumb-ph"><i class="ti ti-layout"></i></div>
+      <div class="p-card-body">
+        <div class="coming-soon-badge">Coming Soon</div>
+        <div class="p-card-title">Event Management Site</div>
+        <div class="p-card-desc">Website for managing and showcasing university club events.</div>
+        <div class="p-card-tags"><span class="p-tag">HTML/CSS</span><span class="p-tag">JavaScript</span><span class="p-tag">Events</span></div>
+        <a class="web-card-link" href="#" target="_blank"><i class="ti ti-brand-github"></i> View on GitHub</a>
+      </div>
+    </div>
+
+  </div><!-- end #projectsGrid -->
+</section>
+<hr class="divider">
+
+<!-- ═══════════════ EDUCATION ═══════════════ -->
+<section id="education">
+  <div class="section-label">Academic background</div>
+  <div class="section-title">Education</div>
+  <!-- <div class="section-sub">Click on any item to see photos and more details.</div> -->
+  <div class="timeline">
+    <div class="tl-item" onclick="openModal('edu1')">
+      <div class="tl-dot"></div>
+      <div class="tl-date">2023 - 2026 (Expected)</div>
+      <div class="tl-title">BSc. Information Technology</div>
+      <div class="tl-sub">Rajarata University of Sri Lanka</div>
+      <div class="tl-desc">Final year undergraduate with focus on Data Analytics and technology-driven solutions.</div>
+      <div class="tl-hint"><i class="ti ti-photo"></i> Click to view photos & details</div>
+    </div>
+    <div class="tl-item" onclick="openModal('edu2')">
+      <div class="tl-dot"></div>
+      <div class="tl-date">Reading — Operational Level</div>
+      <div class="tl-title">CIMA — Chartered Institute of Management Accountants</div>
+      <div class="tl-sub">Completed: Cert BA</div>
+      <div class="tl-desc">Building deep knowledge in management accounting, finance, and business operations.</div>
+      <div class="tl-hint"><i class="ti ti-photo"></i> Click to view photos & details</div>
+    </div>
+    <div class="tl-item" onclick="openModal('edu3')">
+      <div class="tl-dot"></div>
+      <div class="tl-date">Reading</div>
+      <div class="tl-title">Diploma in Digital Marketing & Graphic Design</div>
+      <div class="tl-sub">Belmont Institute of Higher Education, Colombo</div>
+      <div class="tl-hint"><i class="ti ti-photo"></i> Click to view photos & details</div>
+    </div>
+    <div class="tl-item" onclick="openModal('edu4')">
+      <div class="tl-dot"></div>
+      <div class="tl-date">2020</div>
+      <div class="tl-title">G.C.E. Advanced Level</div>
+      <div class="tl-sub">Mahinda Rajapaksha College Homagama</div>
+      <div class="tl-desc">ICT (B), Accounting (C), Economics (C) — bridging technology and finance from the start.</div>
+      <div class="tl-hint"><i class="ti ti-photo"></i> Click to view photos & details</div>
+    </div>
+  </div>
+</section>
+<hr class="divider">
+
+<!-- ═══════════════ CERTIFICATIONS ═══════════════ -->
+<section id="certifications">
+  <div class="section-label">Continuous learning</div>
+  <div class="section-title">Certifications</div>
+  <div class="section-sub">Click any certification to view the certificate.</div>
+  <div class="cert-grid">
+    <div class="cert-card" onclick="openLB('cert-ibm')">
+      <i class="ti ti-certificate cert-icon"></i>
+      <div><div class="cert-name">IBM Data Analyst Professional Certificate</div><div class="cert-org">IBM</div><div class="cert-status">In progress</div></div>
+    </div>
+    <div class="cert-card" onclick="openLB('cert-google')">
+      <i class="ti ti-certificate cert-icon"></i>
+      <div><div class="cert-name">Google AI Essentials</div><div class="cert-org">Google</div></div>
+    </div>
+    <div class="cert-card" onclick="openLB('cert-ai')">
+      <i class="ti ti-certificate cert-icon"></i>
+      <div><div class="cert-name">Introduction to Artificial Intelligence</div><div class="cert-org">SimpliLearn</div></div>
+    </div>
+    <div class="cert-card" onclick="openLB('cert-python')">
+      <i class="ti ti-certificate cert-icon"></i>
+      <div><div class="cert-name">Python for Beginners</div><div class="cert-org">SimpliLearn</div></div>
+    </div>
+    <div class="cert-card" onclick="openLB('cert-pm')">
+      <i class="ti ti-certificate cert-icon"></i>
+      <div><div class="cert-name">Foundations of Project Management</div><div class="cert-org">University of Moratuwa</div></div>
+    </div>
+    <div class="cert-card" onclick="openModal('cert-dm-suite')">
+      <i class="ti ti-certificate cert-icon"></i>
+      <div><div class="cert-name">Digital Marketing Suite</div><div class="cert-org">UniAthena</div><div class="cert-status">5 certifications — click to view all</div></div>
+    </div>
+  </div>
+</section>
+<hr class="divider">
+
+<!-- ═══════════════ LEADERSHIP ═══════════════ -->
+<section id="leadership">
+  <div class="section-label">Beyond the classroom</div>
+  <div class="section-title">Leadership & activities</div>
+  <div class="section-sub">Click any role to view the service letter and details.</div>
+  <div class="leader-grid">
+    <div class="leader-card" onclick="openModal('lead1')"><div class="leader-org">Editor-in-Chief</div><div class="leader-role">Rotaract Club of Rajarata University</div><div class="leader-period">Term 25/26 | Previously: Content Writer (24/25)</div></div>
+    <div class="leader-card" onclick="openModal('lead2')"><div class="leader-org">Content Writer</div><div class="leader-role">WIE Affinity Group - IEEE Student Branch</div><div class="leader-period">2024 – 2026</div></div>
+    <div class="leader-card" onclick="openModal('lead3')"><div class="leader-org">Content Writer</div><div class="leader-role">Women in FOSS Community</div><div class="leader-period">2024 – 2026</div></div>
+    <div class="leader-card" onclick="openModal('lead4')"><div class="leader-org">Content Writer</div><div class="leader-role">ARICT - Rajarata ICT Association</div><div class="leader-period">Present</div></div>
+    <div class="leader-card" onclick="openModal('lead5')"><div class="leader-org">Secretarial Team Member</div><div class="leader-role">MS Club - Rajarata University</div><div class="leader-period">Present</div></div>
+    <div class="leader-card" onclick="openModal('lead6')"><div class="leader-org">Senior Prefect & English Media Unit President</div><div class="leader-role">Kottawa Dharmapala Maha Vidyalaya</div><div class="leader-period">2016 – 2018</div></div>
+  </div>
+</section>
+<hr class="divider">
+
+<!-- ═══════════════ ACHIEVEMENTS ═══════════════ -->
+<section id="achievements">
+  <div class="section-label">Milestones</div>
+  <div class="section-title">Achievements</div>
+  <div class="section-sub">Click any achievement to view photos.</div>
+  <ul class="achieve-list">
+    <li onclick="openModal('ach1')"><i class="ti ti-trophy"></i><span>Represented Rajarata University in Sri Lanka University Games (SLUG) 2025 — Swimming</span></li>
+    <li onclick="openModal('ach2')"><i class="ti ti-trophy"></i><span>Represented Rajarata University in Inter University Games (IUG) 2024 — Swimming</span></li>
+    <li onclick="openModal('ach3')"><i class="ti ti-medal"></i><span>1st Runner's Up — 50m x 4 Freestyle & Medley Relay (women), Inter Faculty Sports 2025</span></li>
+    <li onclick="openModal('ach4')"><i class="ti ti-medal"></i><span>Championship — 50m x 4 Freestyle Relay (women), Fresher's Meet 2024</span></li>
+    <li onclick="openModal('ach5')"><i class="ti ti-medal"></i><span>2nd Runner's Up — 50m Backstroke & Breaststroke, Fresher's Meet 2024</span></li>
+    <li onclick="openModal('ach6')"><i class="ti ti-medal"></i><span>Badminton Championship — Fresher's Meet 2024</span></li>
+    <li onclick="openModal('ach7')"><i class="ti ti-star"></i><span>All-island 1st Place — Group Singing Competition (All Ceylon Buddhist Congress)</span></li>
+    <li onclick="openModal('ach8')"><i class="ti ti-star"></i><span>Consecutive placements in English Day competitions, divisional to zonal level (2012–2017)</span></li>
+  </ul>
+</section>
+<hr class="divider">
+
+<!-- ═══════════════ CONTACT ═══════════════ -->
+<section id="contact">
+  <div class="section-label">Let's connect</div>
+  <div class="section-title">Get in touch</div>
+  <div class="contact-card">
+    <p>I'm open to internship opportunities, trainee accountant roles, and data analyst positions. Let's talk!</p>
+    <div class="contact-links">
+      <a class="contact-link" href="mailto:sayuperera276@gmail.com"><i class="ti ti-mail"></i> sayuperera276@gmail.com</a>
+      <a class="contact-link" href="https://www.linkedin.com/in/sayuniperera" target="_blank"><i class="ti ti-brand-linkedin"></i> LinkedIn</a>
+      <a class="contact-link" href="tel:+94778679630"><i class="ti ti-phone"></i> 0778679630</a>
+    </div>
+  </div>
+</section>
+<footer>Designed with purpose — Sayuni Perera &copy; 2025</footer>
+
+<!-- ═══════════════ MODAL ═══════════════ -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModalOutside(event)">
+  <div class="modal-box">
+    <div class="modal-header">
+      <div class="modal-header-text"><h2 id="modalTitle"></h2><p id="modalSub"></p></div>
+      <button class="modal-close" onclick="closeModal()"><i class="ti ti-x"></i></button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- ═══════════════ LIGHTBOX ═══════════════ -->
+<div class="lightbox" id="lightbox" onclick="closeLBOutside(event)">
+  <div class="lb-inner">
+    <div class="lb-top">
+      <div class="lb-title" id="lbTitle"></div>
+      <button class="lb-close-btn" onclick="closeLB()"><i class="ti ti-x"></i></button>
+    </div>
+    <div id="lbContent"></div>
+  </div>
+</div>
+
+<!-- ═══════════════ SOCIAL POST VIEWER ═══════════════ -->
+<div class="post-viewer" id="postViewer" onclick="closePostOutside(event)">
+  <div class="post-viewer-header">
+    <div class="post-viewer-title" id="postViewerTitle"></div>
+    <button class="post-viewer-close" onclick="closePost()"><i class="ti ti-x"></i></button>
+  </div>
+  <div class="post-viewer-img-wrap" id="postViewerImg"></div>
+</div>
+
+<!-- Your JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
